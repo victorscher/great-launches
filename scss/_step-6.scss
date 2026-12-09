@@ -1,0 +1,121 @@
+.step-6{
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+
+  .card{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+
+    .card-title{
+      font-family: $ibm;
+      font-size: 9vw;
+      text-transform: uppercase;
+      width: 80%;
+    }
+
+    .card-number{
+      margin-top: 5vh;
+      font-family:  $ibmsans;
+      font-size: 25vw;
+      font-weight: 700;
+      -webkit-text-stroke: 1px black;
+      color: white;
+      display: inline-block;
+      width:80%;
+    }
+
+    .card-text{
+      margin-top: 4vh;
+      font-family: $ibmsans;
+      font-size: 4vw;
+      display: inline-block;
+      width: 80%;
+    }
+  }
+
+  .controls{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 10vh;
+    position: absolute;
+    bottom: 10vh;
+    cursor: url("../assets/mao2.png"), auto;
+
+    .box{
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+
+      .prev-arrow{
+        background-image: url("../assets/left-arrow.png");
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: center;
+        width: 10vw;
+        height: 1vh;
+        margin-left: 2vw;
+      }
+
+      .next-arrow{
+        background-image: url("../assets/right-arrow.png");
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: center;
+        width: 10vw;
+        height: 1vh;
+        margin-right: 2vw;
+      }
+    }
+
+    .label{
+      font-family: $ibmsans;
+      font-size: 3vw;
+      line-height: 3vw;
+      transform: translateY(-0.4vh);
+    }
+  }
+
+  @media(min-width: 1024px){
+    display: flex;
+    flex-direction: row;
+    .card{
+      min-width: 50%;
+      width: 50%;
+      position: absolute;
+
+      .card-title{
+        font-size: 3vw;
+      }
+
+      .card-number{
+        font-size: 10vw;
+      }
+
+      .card-text{
+        font-size: 1.5vw;
+      }
+    }
+
+    .controls{
+
+      .box{
+        width: 8vw;
+      }
+      .label{
+        font-size: 1vw;
+        line-height: 1vw;
+      }
+    }
+  }
+}

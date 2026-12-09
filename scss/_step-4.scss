@@ -1,0 +1,209 @@
+.step-4 {
+  width: 100%;
+  height: 120vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+
+  .asteroids-bg {
+    top: 0;
+    position: absolute;
+    z-index: 0;
+    width: 100%;
+    height: 300%;
+    background-image: url('../assets/asteroids-bg.png');
+    background-size: 120%;
+    background-position: center;
+  }
+
+  .necessidades {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: $ibm;
+    text-transform: uppercase;
+    margin-top: 10vh;
+    margin-bottom: 2vh;
+    position: relative;
+    z-index: 2;
+
+    p {
+      padding: 0.1em 0.5em;
+      border: 0.1em solid black;
+      margin-bottom: 0.5vh;
+      font-size: 6vw;
+      font-weight: 700;
+      background-color: white;
+    }
+  }
+
+  .entendemos {
+    align-self: center;
+    font-family: $ibm;
+    text-transform: uppercase;
+    font-size: 5vw;
+    margin-bottom: 25vh;
+    position: relative;
+    z-index: 2;
+  }
+
+  .abordagem {
+    font-family: $ibm;
+    text-transform: uppercase;
+    font-size: 4vw;
+    color: white;
+    background-color: black;
+    display: block;
+    width: max-content;
+    font-weight: 400;
+    padding: 0.2vh 2vw;
+    margin-left: 4vw;
+    margin-bottom: 2vh;
+  }
+
+  .abordagem-2 {
+    display: none;
+  }
+
+  .digital-first {
+    font-family: $anton;
+    text-transform: uppercase;
+    font-size: 32.6vw;
+    line-height: 19vh;
+    transform: translateX(-2vw);
+    display: inline-block;
+    position: relative;
+    z-index: 2;
+  }
+
+  svg {
+    position: absolute;
+    top: 13vh;
+    right: -1vw;
+    z-index: 1;
+    width: 60vw;
+    height: 60vh;
+    z-index: 1;
+  }
+
+  .astronauta-backpack {
+    position: absolute;
+    z-index: 2;
+    right: -1vw;
+    top: 3vh;
+    width: 20vw;
+    height: 25vh;
+    background-image: url('../assets/astrounauta-backpack.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    animation-name: levit;
+    animation-duration: 5s;
+    animation-direction: alternate-reverse;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    transform-origin: center;
+  }
+
+  @keyframes levit {
+    from {
+      transform: rotate(-6deg) translateY(10px);
+    }
+    to {
+      transform: rotate(6deg) translateY(-10px);
+    }
+  }
+
+  @media (max-width: 375px) {
+    svg {
+      top: 14vh;
+    }
+
+    .astronauta-backpack {
+      top: 8.5vh;
+    }
+  }
+
+  @media (min-width: 768px) {
+    height: 140vh;
+
+    .digital-first {
+      line-height: 22.5vh;
+    }
+
+    .abordagem {
+      margin-top: 10vh;
+    }
+
+    svg {
+      top: 26vh;
+      right: 2vw;
+    }
+
+    .astronauta-backpack {
+      top: 9vh;
+      right: 1vw;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    height: 140vh;
+
+    .asteroids-bg {
+      background-size: 50%;
+    }
+
+    .necessidades {
+      p {
+        font-size: 2.5vw;
+      }
+    }
+
+    .entendemos {
+      font-size: 2.5vw;
+    }
+
+    .abordagem {
+      opacity: 0;
+      font-size: 2vw;
+      margin: 0;
+      align-self: center;
+      background-color: transparent;
+      color: black;
+      margin-bottom: 10vh;
+    }
+
+    .abordagem-2 {
+      font-family: $ibm;
+      text-transform: uppercase;
+      font-size: 2vw;
+      color: white;
+      background-color: black;
+      display: block;
+      width: max-content;
+      font-weight: 400;
+      padding: 0.2vh 2vw;
+      margin-top: 10vh;
+      align-self: center;
+    }
+
+    .digital-first {
+      font-size: 13vw;
+      align-self: center;
+    }
+
+    svg {
+      top: 26vh;
+      right: -4vw;
+    }
+
+    .astronauta-backpack {
+      top: 7vh;
+      right: 7vw;
+      width: 25vw;
+      height: 30vh;
+    }
+  }
+}

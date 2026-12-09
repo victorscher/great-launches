@@ -1,0 +1,126 @@
+.rocket-box{
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 3;
+  pointer-events: none;
+
+  .rocket-svg{
+    position: absolute; 
+    bottom: 200px;
+    width: 75vw;
+    height: 520vh;
+    right: 0;
+  }
+
+  .rocket-svg-desk{
+    position: absolute; 
+    bottom: 33vw;
+    width: 67.5vw;
+    height: 580vh;
+    right: 0;
+  }
+  
+  .rocket{
+    width: 20vw;
+    height: 30vh;
+    background-image: url("../assets/1x/foguete1.png");
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    position: absolute;
+    transform: scale(0.5);
+  }
+
+  .rocket-2{
+    width: 20vw;
+    height: 30vh;
+    background-image: url("../assets/1x/foguete5.png");
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    position: absolute;
+    transform: scale(0.5);
+  }
+  
+  .trigger{
+    bottom: 0;
+    width: 100%;
+    position: absolute; 
+    height: 520vh;
+  }
+
+  .rocket-svg-2{
+    position: absolute;
+    top: 20vh;
+    width: 100vw;
+    height: 370vh;
+  }
+
+  .rocket-svg-2-desk{
+    position: absolute;
+    top: 10vh;
+    width: 100vw;
+    height: 450vh;
+  }
+
+    
+  .trigger-2{
+    top: 0;
+    width: 100%;
+    position: absolute; 
+    height: 374vh;
+  }
+
+  @media(max-width: 375px){
+
+    .rocket-svg{
+      position: absolute; 
+      bottom: -180vh;
+      width: 82vw;
+      height: 900vh;
+      right: 0;
+    }
+
+  }
+
+  @media (min-width: 768px){
+    .rocket-svg{
+      position: absolute; 
+      bottom: 400px;
+      width: 70vw;
+      right: 0;
+
+    }
+
+    .rocket-svg-2{
+      position: absolute;
+      height: 300vh;
+    }
+  }
+
+  @media(min-width: 1024px){
+    .rocket-svg{
+      position: absolute; 
+      bottom: 400px;
+      width: 80vw;
+      right: 0;
+    }
+
+    .trigger{
+      bottom: 33vw;
+      width: 100%;
+      position: absolute; 
+      height: 550vh;
+    }
+
+    .trigger-2{
+      top: 10vh;
+      width: 100%;
+      position: absolute; 
+      height: 450vh;
+    }
+  }
+}

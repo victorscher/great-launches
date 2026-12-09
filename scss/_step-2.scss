@@ -1,0 +1,74 @@
+.step-2{
+  height: 170vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+
+  .asteroids-bg{
+    top: -100%;
+    position: absolute;
+    z-index: 0;
+    width: 100%;
+    height: 300%;
+    background-image: url("../assets/asteroids-bg.png");
+    background-size: 140%;
+    background-position: center;
+  }
+
+  .boards{
+    position: relative;
+    width: 100vw;
+    height: 10vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transform: translateY(35vh);
+
+    p{
+      position: absolute;
+      top: 0;
+      width: max-content;
+      white-space: nowrap;
+      font-family: $ibm;
+      font-size: 6vw;
+      text-transform: uppercase;
+      background-color: black;
+      color: white;
+      padding: 0.3vh 2vw;
+    }
+
+    .board-1{
+      transform: rotate(-23deg);
+    }
+
+    .board-2{
+      transform: rotate(23deg);
+    }
+  }
+
+  @media(min-width: 768px){
+    height: 160vh;
+  }
+
+  @media(min-width: 1024px){
+    height:150vh;
+
+    .asteroids-bg{
+      background-size: 50%;
+    }
+
+    .boards{
+      width: 50vw;
+      transform: translateY(20vh);
+
+      p{
+        font-size: 3vw;
+      }
+    }
+  }
+  
+}

@@ -1,0 +1,19 @@
+@mixin asteroid-bg {
+  background-image: url("../assets/asteroids-bg.png");
+  background-position: center;
+  background-size: 170%;
+}
+
+@mixin centralize {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin planet-bg($planet) {
+  background-image: url("../assets/#{$planet}.png");
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+}

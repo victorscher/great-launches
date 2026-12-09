@@ -1,0 +1,329 @@
+.step-3{
+  height: 100vh;
+  width: 100%;
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  z-index: 4;
+  @include centralize;
+
+  .asteroids-bg{
+    top: -100%;
+    position: absolute;
+    z-index: 0;
+    width: 100%;
+    height: 300%;
+    background-image: url("../assets/asteroids-bg.png");
+    background-size: 120%;
+    background-position: center;
+  }
+
+  .planets{
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    @include centralize;
+    overflow: hidden;
+
+    .astrounauta{
+      position: absolute;
+      background-image: url("../assets/ed.png");
+      background-position: center;
+      background-size: contain;
+      background-repeat: no-repeat;
+      width: 24.5vw;
+      height: 25vh;
+      z-index: 3;
+      animation-name: up;
+      animation-duration: 2s;
+      animation-delay: 0.7s;
+      animation-iteration-count: infinite;
+      animation-direction: alternate;
+      animation-timing-function: ease-in;
+    }
+
+    @keyframes up {
+      from{
+        transform: translateY(0);
+      }to{
+        transform: translateY(-1.2vh);
+      }
+    }
+
+    span{
+      position: absolute;
+      z-index: 4;
+      font-family: $ibm;
+      white-space: nowrap;
+      text-transform: uppercase;
+      border: 0.5vw solid black;
+      padding: 1vh 4vw;
+      font-size: 5vw;
+      background-color: white;
+    }
+
+    .orbit-center{
+      z-index: 1;
+      position: absolute;
+      width: 30vw;
+      height: 30vw;
+      border-radius: 50%;
+      border: 1vw solid black;
+    }
+
+    .planet-box{
+      position: absolute;
+      z-index: 2;
+      animation-name: rotate;
+      animation-iteration-count: infinite;
+      animation-direction: normal;
+      animation-timing-function: linear;
+      @include centralize;
+    }
+
+    @keyframes rotate {
+      from{
+        transform: rotate(0);
+      }to{
+        transform: rotate(360deg);
+      }
+    }
+
+    .planet{
+      position: absolute;
+      transform-origin: center;
+    }
+
+    .orbit{
+      z-index: 1;
+      position: absolute;
+      background-color: transparent;
+      border-radius: 50%;
+      border: 1px solid black;
+    }
+
+    .planet-box-1{
+      width: 40vw;
+      height: 40vw;
+      animation-duration: 13s;
+    }
+
+    .planet-1{
+      @include planet-bg("planet-1");
+      width: 25px;
+      height: 25px;
+      transform-origin: center;
+      bottom: -12.5px;
+    }
+
+    .orbit-1{
+      width: 40vw;
+      height: 40vw;
+    }
+
+    .planet-box-2{
+      width: 50vw;
+      height: 50vw;
+      animation-duration: 18s;
+    }
+
+    .planet-2{
+      @include planet-bg("planet-2");
+      width: 40px;
+      height: 23px;
+      top: -11.5px;
+    }
+
+    .orbit-2{
+      width: 50vw;
+      height: 50vw;
+    }
+
+    .planet-box-3{
+      width: 65vw;
+      height: 65vw;
+      animation-duration: 14s;
+    }
+
+    .planet-3{
+      @include planet-bg("planet-3");
+      width: 40px;
+      height: 40px;
+      bottom: -20px;
+    }
+
+    .orbit-3{
+      width: 65vw;
+      height: 65vw;
+    }
+
+    .planet-box-4{
+      width: 80vw;
+      height: 80vw;
+      animation-duration: 15s;
+    }
+    
+    .planet-4{
+      @include planet-bg("planet-4");
+      width: 42px;
+      height: 42px;
+      top: -21px;
+    }
+
+    .orbit-4{
+      width: 80vw;
+      height: 80vw;
+    }
+
+    .planet-box-5{
+      width: 95vw;
+      height: 95vw;
+      animation-duration: 12s;
+    }
+    
+    .planet-5{
+      @include planet-bg("planet-5");
+      width: 40px;
+      height: 40px;
+      bottom: -20px;
+    }
+
+    .orbit-5{
+      width: 95vw;
+      height: 95vw;
+    }
+
+    .planet-box-6{
+      width: 120vw;
+      height: 120vw;
+      animation-duration: 17s;
+    }
+
+    .planet-6{
+      @include planet-bg("planet-5");
+      width: 45px;
+      height: 45px;
+      top: -25px;
+    }
+
+    .planet-7{
+      @include planet-bg("planet-10");
+      width: 45px;
+      height: 45px;
+      bottom: -25px;
+    }
+
+    .planet-8{
+      @include planet-bg("planet-9");
+      width: 30px;
+      height: 30px;
+      top: -20px;
+    }
+
+    .orbit-6{
+      width: 120vw;
+      height: 120vw;
+    }
+  }
+
+  @media(min-width: 768px){
+    
+    .planets{
+      height: 100%;
+    }
+  }
+
+  @media(min-width: 1024px){
+    height: 200vh;
+
+    .asteroids-bg{
+      background-size: 50%;
+      top: 0%;
+    }
+
+    .planets{
+
+      .astrounauta{
+        width: 24.5vw;
+        height: 35vh;
+      }
+
+      span{
+        border: 0.2vw solid black;
+        padding: 1vh 2vw;
+        font-size: 2.5vw;
+      }
+
+      .orbit-center{
+        width: 12vw;
+        height: 12vw;
+        border: 0.5vw solid black;
+      }
+
+      .planet-box-1{
+        width: 18vw;
+        height: 18vw;
+      }
+
+      .orbit-1{
+        width: 18vw;
+        height: 18vw;
+      }
+
+      .planet-box-2{
+        width: 23vw;
+        height: 23vw;
+      }
+
+      .orbit-2{
+        width: 23vw;
+        height: 23vw;
+      }
+
+      .planet-box-3{
+        width: 28vw;
+        height: 28vw;
+      }
+
+      .orbit-3{
+        width: 28vw;
+        height: 28vw;
+      }
+
+      .planet-box-4{
+        width: 33vw;
+        height: 33vw;
+        animation-duration: 15s;
+      }
+
+      .orbit-4{
+        width: 33vw;
+        height: 33vw;
+      }
+
+      .planet-box-5{
+        width: 38vw;
+        height: 38vw;
+        animation-duration: 12s;
+      }
+
+      .orbit-5{
+        width: 38vw;
+        height: 38vw;
+      }
+
+      .planet-box-6{
+        width: 43vw;
+        height: 43vw;
+        animation-duration: 17s;
+      }
+
+      .orbit-6{
+        width: 43vw;
+        height: 43vw;
+      }
+    }
+  }
+}

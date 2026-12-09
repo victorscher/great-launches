@@ -1,0 +1,925 @@
+.step-8{
+  width: 100%;
+  height: 150vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: hidden;
+  position: relative;
+
+  .astronauta-baloon{
+    position: relative;
+    z-index: 1;
+    margin-top: 10vh;
+    width: 30%;
+    height: 30vh;
+    background-image: url("../assets/astronauta-baloon.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+  }
+
+  .asteroids-bg{
+    top: -200px;
+    position: absolute;
+    z-index: 0;
+    width: 100%;
+    height: 200%;
+    background-image: url("../assets/asteroids-bg-white.png");
+    background-size: 100%;
+    background-color: black;
+  }
+
+  .baloon-svg{
+    position: absolute;
+    width: 100vw;
+    height: 55vh;
+    top:-10vh;
+    left: -15vw;
+    z-index: 1;
+  }
+
+  .animation-box{
+    margin-top: 25vh;
+    position: relative;
+    z-index: 1;
+    width: 80vw;
+    height: 60vh;
+    display: grid;
+    grid-template-columns: 1.5% 4.5% 5.4% 5% 2% 5.2% 2.2% 4.2% 14.2% 6.8% 14.8% 4.2% 2.2% 5.2% 6.2% 5% 5% 6.5%;
+    grid-template-rows: 8.8% 4.3% 3.1% 3.4% 3.3% 3.9% 3.4% 3.6% 2.5% 3.8% 4% 2.9% 3.6% 3.4% 3.4% 4.2% 2.5% 4.3% 4.4% 2.5% 8.5% 16.2%;
+    transform: translateY(-10vh);
+
+    .title{
+      grid-row: 22 / 23;
+      grid-column: 1 / 19;
+      display: block;
+      font-family: $ibmsans;
+      font-size: 5vw;
+      text-transform: uppercase;
+      color: white;
+      align-self: start;
+      justify-self: center;
+      border: 1vw solid white;
+      padding: 1vh 3vw;
+    }
+
+    .board{
+      width: 100%;
+      height: 100%;
+      background-color: white;
+      border-radius: 2px;
+      @include centralize;
+
+      p{
+        font-family: $ibmsans;
+        font-size: 5vw;
+        text-transform: uppercase;
+      }
+    }
+
+    .estrategia{
+      grid-row: 18 / 21;
+      grid-column: 6 / 15;
+    }
+
+    .conceito{
+      grid-row: 14 / 17;
+      grid-column: 7 / 14;
+    }
+
+    .metas{
+      grid-row: 10 / 13;
+      grid-column: 9 / 12;
+    }
+
+    .passos{
+      grid-row: 6 / 9;
+      grid-column: 8 / 13;
+    }
+
+    .orcamento{
+      grid-row: 2 / 5;
+      grid-column: 6 / 15;
+    }
+
+    .hose{
+      position: relative;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+
+      .box{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        animation-iteration-count: infinite;
+        animation-direction: normal;
+        animation-timing-function: linear;
+        
+        div{
+          background-color: white;
+        }
+      }
+    }
+
+    .hose-1{
+      grid-row: 21 / 22;
+      grid-column: 10 / 11;
+      border-left: 3px solid white;
+      border-right: 3px solid white;
+
+      .box{
+        flex-direction: column;
+        animation-name: fluidY-1;
+        animation-duration: 6s;
+        height: max-content;
+
+        @keyframes fluidY-1{
+          from{ 
+            transform: translateY(0);
+          }to{
+            transform: translateY(-50%);
+          }
+        }
+        
+        div{
+          transform: rotate(40deg);
+          min-height: 1.5vw;
+          width: 10vw;
+          margin-bottom: 3vw;
+        }  
+      }
+    }
+
+    .hose-2{
+      grid-row: 19 / 20;
+      grid-column: 15 / 17;
+
+      .box{
+        flex-direction: row;
+        justify-content: center;
+        animation-name: fluidX-2;
+        animation-duration: 3s;
+
+        @keyframes fluidX-2{
+          from{ 
+            transform: translateX(0);
+          }to{
+            transform: translateX(4.5vw);
+          }
+        }
+
+        div{
+          height: 10vw;
+          min-width: 1.5vw;
+          margin-right: 3vw;
+          transform: rotate(-40deg);
+        }
+      }
+    }
+
+    .hose-2-border{
+      grid-row: 19 / 20;
+      grid-column: 15 / 16;
+      width: 100%;
+      height: 100%;
+      border-top: 3px solid white;
+      border-bottom: 3px solid white;
+    }
+
+    .hose-2-corner{
+      grid-row: 19 / 20;
+      grid-column: 16 / 17;
+      width: 100%;
+      height: 100%;
+      border-right: 3px solid white;
+      border-bottom: 3px solid white;
+      
+      .corner{
+        width: 3px;
+        height: 3px;
+        background-color: white;
+      }
+    }
+    
+    .hose-3{
+      grid-row: 15 / 19;
+      grid-column: 16 / 17;
+
+      .box{
+        flex-direction: column;
+        animation-name: fluidY-3;
+        animation-duration: 6s;
+
+        @keyframes fluidY-3{
+          from{ 
+            transform: translateY(0);
+          }to{
+            transform: translateY(-9vw);
+          }
+        }
+        
+        div{
+          transform: rotate(40deg);
+          min-height: 1.5vw;
+          width: 10vw;
+          margin-bottom: 3vw;
+        }  
+
+        div:nth-child(1){
+          margin-top: 0.2vw;
+        }
+      }
+    }
+
+    .hose-3-border{
+      border-right: 3px solid white;
+      border-left: 3px solid white;
+      grid-row: 16 / 19;
+      grid-column: 16 / 17;
+    }
+
+    .hose-3-corner{
+      grid-row: 15 / 16;
+      grid-column: 16 / 17;
+      width: 100%;
+      height: 100%;
+      border-top: 3px solid white;
+      border-right: 3px solid white;
+      position: relative;
+      
+      .corner{
+        width: 3px;
+        height: 3px;
+        background-color: white;
+        position: absolute;
+        left: 0;
+        bottom: 0;
+      }
+    }
+
+    .hose-4{
+      grid-row: 15 / 16;
+      grid-column: 14 / 17;
+
+      .box{
+        flex-direction: row;
+        justify-content: center;
+        animation-name: fluidX-4;
+        animation-duration: 3s;
+
+        @keyframes fluidX-4{
+          from{ 
+            transform: translateX(0);
+          }to{
+            transform: translateX(-4.5vw);
+          }
+        }
+
+        div{
+          height: 10vw;
+          min-width: 1.5vw;
+          margin-right: 3vw;
+          transform: rotate(40deg);
+        }
+      }
+    }
+
+    .hose-4-border{
+      border-top: 3px solid white;
+      border-bottom: 3px solid white;
+      grid-row: 15 / 16;
+      grid-column: 14 / 16;
+    }
+
+    .hose-5{
+      grid-row: 15 / 16;
+      grid-column: 4 / 7;
+
+      .box{
+        flex-direction: row;
+        justify-content: center;
+        animation-name: fluid-5;
+        animation-duration: 3s;
+
+        @keyframes fluid-5{
+          from{ 
+            transform: translateX(0);
+          }to{
+            transform: translateX(-4.5vw);
+          }
+        }
+
+        div{
+          height: 10vw;
+          min-width: 1.5vw;
+          margin-right: 3vw;
+          transform: rotate(43deg);
+        }
+      }
+    }
+
+    .hose-5-border{
+      grid-row: 15 / 16;
+      grid-column: 5 / 7;
+      border-top: 3px solid white;
+      border-bottom: 3px solid white;
+    }
+
+    .hose-5-corner{
+      grid-row: 15 / 16;
+      grid-column: 4 / 5;
+      width: 100%;
+      height: 100%;
+      border-left: 3px solid white;
+      border-bottom: 3px solid white;
+      position: relative;
+      
+      .corner{
+        width: 3px;
+        height: 3px;
+        background-color: white;
+        position: absolute;
+        right: 0;
+        top: 0;
+      }
+    }
+
+    .hose-6{
+      grid-row: 11 / 15;
+      grid-column: 4 / 5;
+
+      .box{
+        flex-direction: column;
+        animation-name: fluidY-6;
+        animation-duration: 6s;
+
+        @keyframes fluidY-6{
+          from{ 
+            transform: translateY(0);
+          }to{
+            transform: translateY(-9vw);
+          }
+        }
+        
+        div{
+          transform: rotate(-42deg);
+          min-height: 1.5vw;
+          width: 10vw;
+          margin-bottom: 3vw;
+        }  
+
+        div:nth-child(1){
+          margin-top: 1.4vw;
+        }
+      }
+    }
+
+    .hose-6-border{
+      grid-row: 12 / 15;
+      grid-column: 4 / 5;
+      border-left: 3px solid white;
+      border-right: 3px solid white;
+    }
+
+    .hose-6-corner{
+      grid-row: 11 / 12;
+      grid-column: 4 / 5;
+      width: 100%;
+      height: 100%;
+      border-left: 3px solid white;
+      border-top: 3px solid white;
+      position: relative;
+      
+      .corner{
+        width: 3px;
+        height: 3px;
+        background-color: white;
+        position: absolute;
+        right: 0;
+        bottom: 0;
+      }
+    }
+
+    .hose-7{
+      grid-row: 11 / 12;
+      grid-column: 4 / 9;
+
+      .box{
+        flex-direction: row;
+        justify-content: center;
+        animation-name: fluidX-7;
+        animation-duration: 3s;
+
+        @keyframes fluidX-7{
+          from{ 
+            transform: translateX(0);
+          }to{
+            transform: translateX(4.2vw);
+          }
+        }
+
+        div{
+          height: 10vw;
+          min-width: 1.5vw;
+          margin-right: 3vw;
+          transform: rotate(-40deg);
+        }
+      }
+    }
+
+    .hose-7-border{
+      grid-row: 11 / 12;
+      grid-column: 5 / 9;
+      width: 100%;
+      height: 100%;
+      border-top: 3px solid white;
+      border-bottom: 3px solid white;
+    }
+  }
+
+  .hose-8{
+    grid-row: 11 / 12;
+    grid-column: 12 / 17;
+
+    .box{
+      flex-direction: row;
+      justify-content: center;
+      animation-name: fluidX-7;
+      animation-duration: 3s;
+
+      @keyframes fluidX-7{
+        from{ 
+          transform: translateX(0);
+        }to{
+          transform: translateX(4.2vw);
+        }
+      }
+
+      div{
+        height: 10vw;
+        min-width: 1.5vw;
+        margin-right: 3vw;
+        transform: rotate(-40deg);
+      }
+    }
+  }
+  
+  .hose-8-border{
+    grid-row: 11 / 12;
+    grid-column: 12 / 16;
+    width: 100%;
+    height: 100%;
+    border-top: 3px solid white;
+    border-bottom: 3px solid white;
+  }
+
+  .hose-8-corner{
+    grid-row: 11 / 12;
+    grid-column: 16 / 17;
+    width: 100%;
+    height: 100%;
+    border-bottom: 3px solid white;
+    border-right: 3px solid white;
+    position: relative;
+    
+    .corner{
+      width: 3px;
+      height: 3px;
+      background-color: white;
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+  }
+
+  .hose-9{
+    grid-row: 7 / 11;
+    grid-column: 16 / 17;
+
+    .box{
+      flex-direction: column;
+      animation-name: fluidY-3;
+      animation-duration: 6s;
+
+      @keyframes fluidY-3{
+        from{ 
+          transform: translateY(0);
+        }to{
+          transform: translateY(-9vw);
+        }
+      }
+      
+      div{
+        transform: rotate(40deg);
+        min-height: 1.5vw;
+        width: 10vw;
+        margin-bottom: 3vw;
+      }  
+
+      div:nth-child(1){
+        margin-top: 0.2vw;
+      }
+    }
+  }
+
+  .hose-9-border{
+    grid-row: 8 / 11;
+    grid-column: 16 / 17;
+    width: 100%;
+    height: 100%;
+    border-left: 3px solid white;
+    border-right: 3px solid white;
+  }
+
+  .hose-9-corner{
+    grid-row: 7 / 8;
+    grid-column: 16 / 17;
+    width: 100%;
+    height: 100%;
+    border-top: 3px solid white;
+    border-right: 3px solid white;
+    position: relative;
+    
+    .corner{
+      width: 3px;
+      height: 3px;
+      background-color: white;
+      position: absolute;
+      bottom: 0;
+      left: 0;
+    }
+  }
+
+  .hose-10{
+    grid-row: 7 / 8;
+    grid-column: 13 / 17;
+
+    .box{
+      flex-direction: row;
+      justify-content: center;
+      animation-name: fluidX-4;
+      animation-duration: 3s;
+
+      @keyframes fluidX-4{
+        from{ 
+          transform: translateX(0);
+        }to{
+          transform: translateX(-4.5vw);
+        }
+      }
+
+      div{
+        height: 10vw;
+        min-width: 1.5vw;
+        margin-right: 3vw;
+        transform: rotate(40deg);
+      }
+    }
+  }
+
+  .hose-10-border{
+    grid-row: 7 / 8;
+    grid-column: 13 / 16;
+    width: 100%;
+    height: 100%;
+    border-top: 3px solid white;
+    border-bottom: 3px solid white;
+  }
+
+  .hose-11{
+    grid-row: 7 / 8;
+    grid-column: 2 / 8;
+
+    .box{
+      flex-direction: row;
+      justify-content: center;
+      animation-name: fluidX-4;
+      animation-duration: 3s;
+
+      @keyframes fluidX-4{
+        from{ 
+          transform: translateX(0);
+        }to{
+          transform: translateX(-4.5vw);
+        }
+      }
+
+      div{
+        height: 10vw;
+        min-width: 1.5vw;
+        margin-right: 3vw;
+        transform: rotate(40deg);
+      }
+    }
+  }
+
+  .hose-11-border{
+    grid-row: 7 / 8;
+    grid-column: 3 / 8;
+    width: 100%;
+    height: 100%;
+    border-top: 3px solid white;
+    border-bottom: 3px solid white;
+  }
+
+  
+  .hose-11-corner{
+    grid-row: 7 / 8;
+    grid-column: 2 / 3;
+    width: 100%;
+    height: 100%;
+    border-bottom: 3px solid white;
+    border-left: 3px solid white;
+    position: relative;
+    
+    .corner{
+      width: 3px;
+      height: 3px;
+      background-color: white;
+      position: absolute;
+      top: 0;
+      right: 0;
+    }
+  }
+
+  .hose-12{
+    grid-row: 3 / 7;
+      grid-column: 2 / 3;
+
+      .box{
+        flex-direction: column;
+        animation-name: fluidY-6;
+        animation-duration: 6s;
+
+        @keyframes fluidY-6{
+          from{ 
+            transform: translateY(0);
+          }to{
+            transform: translateY(-9vw);
+          }
+        }
+        
+        div{
+          transform: rotate(-42deg);
+          min-height: 1.5vw;
+          width: 10vw;
+          margin-bottom: 3vw;
+        }  
+
+        div:nth-child(1){
+          margin-top: 3.8vw;
+        }
+      }
+  }
+
+  .hose-12-border{
+    grid-row: 4 / 7;
+    grid-column: 2 / 3;
+    width: 100%;
+    height: 100%;
+    border-left: 3px solid white;
+    border-right: 3px solid white;
+  }
+
+  .hose-12-corner{
+    grid-row: 3 / 4;
+    grid-column: 2 / 3;
+    width: 100%;
+    height: 100%;
+    border-left: 3px solid white;
+    border-top: 3px solid white;
+    position: relative;
+    
+    .corner{
+      width: 3px;
+      height: 3px;
+      background-color: white;
+      position: absolute;
+      bottom: 0;
+      right: 0;
+    }
+  }
+
+  .hose-13{
+    grid-row: 3 / 4;
+    grid-column: 2 / 6;
+
+    .box{
+      flex-direction: row;
+      justify-content: center;
+      animation-name: fluidX-7;
+      animation-duration: 3s;
+
+      @keyframes fluidX-7{
+        from{ 
+          transform: translateX(0);
+        }to{
+          transform: translateX(4.2vw);
+        }
+      }
+
+      div{
+        height: 10vw;
+        min-width: 1.5vw;
+        margin-right: 3vw;
+        transform: rotate(-40deg);
+      }
+    }
+  }
+
+  
+  .hose-13-border{
+    grid-row: 3 / 4;
+    grid-column: 3 / 6;
+    width: 100%;
+    height: 100%;
+    border-top: 3px solid white;
+    border-bottom: 3px solid white;
+  }
+
+  .hose-14{
+    grid-row: 3 / 4;
+    grid-column: 15 / 18;
+
+    .box{
+      flex-direction: row;
+      justify-content: center;
+      animation-name: fluidX-7;
+      animation-duration: 3s;
+
+      @keyframes fluidX-7{
+        from{ 
+          transform: translateX(0);
+        }to{
+          transform: translateX(4.2vw);
+        }
+      }
+
+      div{
+        height: 10vw;
+        min-width: 1.5vw;
+        margin-right: 3vw;
+        transform: rotate(-40deg);
+      }
+    }
+  }
+
+  .hose-14-border{
+    grid-row: 3 / 4;
+    grid-column: 15 / 17;
+    width: 100%;
+    height: 100%;
+    border-top: 3px solid white;
+    border-bottom: 3px solid white;
+  }
+
+  .hose-14-corner{
+    grid-row: 3 / 4;
+    grid-column: 17 / 18;
+    width: 100%;
+    height: 100%;
+    border-bottom: 3px solid white;
+    border-right: 3px solid white;
+    position: relative;
+    
+    .corner{
+      width: 3px;
+      height: 3px;
+      background-color: white;
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+  }
+
+  .hose-15{
+    grid-row: 1 / 3;
+      grid-column: 17 / 18;
+
+      .box{
+        flex-direction: column;
+        animation-name: fluidY-3;
+        animation-duration: 6s;
+
+        @keyframes fluidY-3{
+          from{ 
+            transform: translateY(0);
+          }to{
+            transform: translateY(-9vw);
+          }
+        }
+        
+        div{
+          transform: rotate(40deg);
+          min-height: 1.5vw;
+          width: 10vw;
+          margin-bottom: 3vw;
+        }  
+
+        div:nth-child(1){
+          margin-top: 2.4vw;
+        }
+      }
+  }
+
+  .hose-15-border{
+    grid-row: 1 / 3;
+    grid-column: 17 / 18;
+    width: 100%;
+    height: 100%;
+    border-left: 3px solid white;
+    border-right: 3px solid white;
+  }
+
+  .nave-box{
+    position: relative;
+    grid-row: 1 / 2;
+    grid-column: 1 / lastline;
+    width: 100%;
+    height: 100%;
+
+    .nave{
+      position: absolute;
+      top: -16vw;
+      right: -7.5vw;
+      width: 30vw;
+      height: 20vw;
+      background-image: url("../assets/nave.png");
+      background-position: center;
+      background-size: contain;
+      background-repeat: no-repeat;
+      animation-name: up;
+      animation-duration: 2s;
+      animation-delay: 0.7s;
+      animation-iteration-count: infinite;
+      animation-direction: alternate;
+      animation-timing-function: ease-in;
+    }
+
+    @keyframes up {
+      from{
+        transform: translateY(0);
+      }to{
+        transform: translateY(-1.2vh);
+      }
+    }
+  }
+
+  @media(min-width: 768px){
+    transform: translateY(-1px);
+
+    .animation-box{
+      width: 70vw;
+    }
+
+    .astronauta-baloon{
+      margin-top: 10vh;
+      width: 25%;
+    }
+  }
+
+  @media(min-width: 1024px){
+    height: 160vh;
+    background-size: 50%;
+
+    .asteroids-bg{
+      background-size: 50%;
+    }
+
+    .baloon-svg{
+      position: absolute !important;
+      height: 85vh;
+    }
+
+    .animation-box{
+      width: 40vw;
+      height: 70vh;
+
+      .title{
+        font-size: 2vw;
+        border: 0.4vw solid white;
+      }
+
+      .board{
+
+        p{
+          font-size: 1.8vw;
+        }
+      }
+
+      .nave-box{
+
+        .nave{
+          width: 12vw;
+          height: 15vw;
+          top: -10vw;
+          right: -3vw;
+        }
+      }
+    }
+  }
+}

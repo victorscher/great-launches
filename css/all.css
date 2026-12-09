@@ -1,0 +1,2443 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column-reverse;
+  position: relative;
+  width: 100%;
+  cursor: url("../assets/mao1.png"), auto;
+}
+
+.step-1 {
+  height: 100vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+.step-1 h1 {
+  font-family: "IBM Plex Mono";
+  text-transform: uppercase;
+  font-size: 15.4vw;
+  line-height: 30vw;
+  position: absolute;
+  top: 70vh;
+  left: 12vw;
+  width: max-content;
+  transform: rotate(-90deg);
+  transform-origin: 0 0;
+  z-index: 2;
+}
+.step-1 h1 .lancamento {
+  font-family: "Anton";
+  font-size: 40vw;
+  letter-spacing: 3vw;
+}
+.step-1 h1 span {
+  position: relative;
+  z-index: 2;
+}
+.step-1 h1 .astrounauta-bust {
+  position: absolute;
+  background-image: url("../assets/astrounauta-bust.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 36vw;
+  height: 25vh;
+  top: 18vw;
+  right: -100px;
+  transform: rotate(90deg);
+  z-index: 1;
+}
+.step-1 .clouds {
+  width: 100%;
+  height: 40vh;
+  position: absolute;
+  top: 8vh;
+  z-index: 1;
+  overflow: hidden;
+}
+.step-1 .clouds .animation-box {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+}
+@keyframes infinite-cloud {
+  from {
+    transform: translateX(0%);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+.step-1 .clouds .animation-box .cloud-1 {
+  position: absolute;
+  left: 67vw;
+  bottom: 0;
+  background-image: url("../assets/cloud-1.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 30vw;
+  height: 10vh;
+}
+.step-1 .clouds .animation-box .cloud-2 {
+  position: absolute;
+  left: 10vw;
+  bottom: 8vh;
+  background-image: url("../assets/cloud-3.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 30vw;
+  height: 10vh;
+}
+.step-1 .clouds .animation-box .cloud-3 {
+  position: absolute;
+  left: 65vw;
+  background-image: url("../assets/cloud-2.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 30vw;
+  height: 10vh;
+}
+.step-1 .clouds .animation-box .cloud-4 {
+  position: absolute;
+  left: 167vw;
+  bottom: 0;
+  background-image: url("../assets/cloud-1.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 30vw;
+  height: 10vh;
+}
+.step-1 .clouds .animation-box .cloud-5 {
+  position: absolute;
+  left: 110vw;
+  bottom: 8vh;
+  background-image: url("../assets/cloud-3.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 30vw;
+  height: 10vh;
+}
+.step-1 .clouds .animation-box .cloud-6 {
+  position: absolute;
+  left: 165vw;
+  background-image: url("../assets/cloud-2.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 30vw;
+  height: 10vh;
+}
+.step-1 .clouds .animation-box-1 {
+  animation-name: infinite-cloud;
+  animation-duration: 20s;
+  animation-direction: normal;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+.step-1 .clouds .animation-box-2 {
+  animation-name: infinite-cloud;
+  animation-duration: 15s;
+  animation-direction: normal;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+.step-1 .clouds .animation-box-3 {
+  animation-name: infinite-cloud;
+  animation-duration: 30s;
+  animation-direction: normal;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+.step-1 .scroll-up {
+  width: 100%;
+  position: absolute;
+  bottom: 18vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.step-1 .scroll-up span {
+  font-family: "IBM Plex Mono";
+  font-size: 3.5vw;
+  color: #242424;
+}
+.step-1 .scroll-up .arrow-up {
+  background-image: url("../assets/arrow-up.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 8vw;
+  height: 3vh;
+  margin-bottom: 2vh;
+  animation-name: up;
+  animation-duration: 0.7s;
+  animation-delay: 0.7s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: ease-in;
+}
+@keyframes up {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-1.2vh);
+  }
+}
+.step-1 .moon-floor {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 15vh;
+  background-image: url("../assets/moon-floor.svg");
+  background-size: cover;
+  background-position: center;
+}
+@media (min-width: 1024px) {
+  .step-1 {
+    height: 110vh;
+  }
+  .step-1 h1 {
+    font-size: 5vw;
+    line-height: 8vw;
+    position: static;
+    transform: none;
+    margin-top: 30vh;
+  }
+  .step-1 h1 .lancamento {
+    font-size: 9.2vw;
+  }
+  .step-1 h1 .astrounauta-bust {
+    display: none;
+  }
+  .step-1 .scroll-up {
+    bottom: 30vh;
+  }
+  .step-1 .scroll-up span {
+    font-size: 2vw;
+  }
+  .step-1 .moon-floor {
+    position: absolute;
+    bottom: 0;
+    width: 90%;
+    height: 30vh;
+    background-image: url("../assets/moon-floor.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+}
+
+.step-2 {
+  height: 170vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+.step-2 .asteroids-bg {
+  top: -100%;
+  position: absolute;
+  z-index: 0;
+  width: 100%;
+  height: 300%;
+  background-image: url("../assets/asteroids-bg.png");
+  background-size: 140%;
+  background-position: center;
+}
+.step-2 .boards {
+  position: relative;
+  width: 100vw;
+  height: 10vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform: translateY(35vh);
+}
+.step-2 .boards p {
+  position: absolute;
+  top: 0;
+  width: max-content;
+  white-space: nowrap;
+  font-family: "IBM Plex Mono";
+  font-size: 6vw;
+  text-transform: uppercase;
+  background-color: black;
+  color: white;
+  padding: 0.3vh 2vw;
+}
+.step-2 .boards .board-1 {
+  transform: rotate(-23deg);
+}
+.step-2 .boards .board-2 {
+  transform: rotate(23deg);
+}
+@media (min-width: 768px) {
+  .step-2 {
+    height: 160vh;
+  }
+}
+@media (min-width: 1024px) {
+  .step-2 {
+    height: 150vh;
+  }
+  .step-2 .asteroids-bg {
+    background-size: 50%;
+  }
+  .step-2 .boards {
+    width: 50vw;
+    transform: translateY(20vh);
+  }
+  .step-2 .boards p {
+    font-size: 3vw;
+  }
+}
+
+.step-3 {
+  height: 100vh;
+  width: 100%;
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.step-3 .asteroids-bg {
+  top: -100%;
+  position: absolute;
+  z-index: 0;
+  width: 100%;
+  height: 300%;
+  background-image: url("../assets/asteroids-bg.png");
+  background-size: 120%;
+  background-position: center;
+}
+.step-3 .planets {
+  position: relative;
+  width: 100%;
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.step-3 .planets .astrounauta {
+  position: absolute;
+  background-image: url("../assets/ed.png");
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 24.5vw;
+  height: 25vh;
+  z-index: 3;
+  animation-name: up;
+  animation-duration: 2s;
+  animation-delay: 0.7s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: ease-in;
+}
+@keyframes up {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-1.2vh);
+  }
+}
+.step-3 .planets span {
+  position: absolute;
+  z-index: 4;
+  font-family: "IBM Plex Mono";
+  white-space: nowrap;
+  text-transform: uppercase;
+  border: 0.5vw solid black;
+  padding: 1vh 4vw;
+  font-size: 5vw;
+  background-color: white;
+}
+.step-3 .planets .orbit-center {
+  z-index: 1;
+  position: absolute;
+  width: 30vw;
+  height: 30vw;
+  border-radius: 50%;
+  border: 1vw solid black;
+}
+.step-3 .planets .planet-box {
+  position: absolute;
+  z-index: 2;
+  animation-name: rotate;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+  animation-timing-function: linear;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+@keyframes rotate {
+  from {
+    transform: rotate(0);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.step-3 .planets .planet {
+  position: absolute;
+  transform-origin: center;
+}
+.step-3 .planets .orbit {
+  z-index: 1;
+  position: absolute;
+  background-color: transparent;
+  border-radius: 50%;
+  border: 1px solid black;
+}
+.step-3 .planets .planet-box-1 {
+  width: 40vw;
+  height: 40vw;
+  animation-duration: 13s;
+}
+.step-3 .planets .planet-1 {
+  background-image: url("../assets/planet-1.png");
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 25px;
+  height: 25px;
+  transform-origin: center;
+  bottom: -12.5px;
+}
+.step-3 .planets .orbit-1 {
+  width: 40vw;
+  height: 40vw;
+}
+.step-3 .planets .planet-box-2 {
+  width: 50vw;
+  height: 50vw;
+  animation-duration: 18s;
+}
+.step-3 .planets .planet-2 {
+  background-image: url("../assets/planet-2.png");
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 40px;
+  height: 23px;
+  top: -11.5px;
+}
+.step-3 .planets .orbit-2 {
+  width: 50vw;
+  height: 50vw;
+}
+.step-3 .planets .planet-box-3 {
+  width: 65vw;
+  height: 65vw;
+  animation-duration: 14s;
+}
+.step-3 .planets .planet-3 {
+  background-image: url("../assets/planet-3.png");
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 40px;
+  height: 40px;
+  bottom: -20px;
+}
+.step-3 .planets .orbit-3 {
+  width: 65vw;
+  height: 65vw;
+}
+.step-3 .planets .planet-box-4 {
+  width: 80vw;
+  height: 80vw;
+  animation-duration: 15s;
+}
+.step-3 .planets .planet-4 {
+  background-image: url("../assets/planet-4.png");
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 42px;
+  height: 42px;
+  top: -21px;
+}
+.step-3 .planets .orbit-4 {
+  width: 80vw;
+  height: 80vw;
+}
+.step-3 .planets .planet-box-5 {
+  width: 95vw;
+  height: 95vw;
+  animation-duration: 12s;
+}
+.step-3 .planets .planet-5 {
+  background-image: url("../assets/planet-5.png");
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 40px;
+  height: 40px;
+  bottom: -20px;
+}
+.step-3 .planets .orbit-5 {
+  width: 95vw;
+  height: 95vw;
+}
+.step-3 .planets .planet-box-6 {
+  width: 120vw;
+  height: 120vw;
+  animation-duration: 17s;
+}
+.step-3 .planets .planet-6 {
+  background-image: url("../assets/planet-5.png");
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 45px;
+  height: 45px;
+  top: -25px;
+}
+.step-3 .planets .planet-7 {
+  background-image: url("../assets/planet-10.png");
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 45px;
+  height: 45px;
+  bottom: -25px;
+}
+.step-3 .planets .planet-8 {
+  background-image: url("../assets/planet-9.png");
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 30px;
+  height: 30px;
+  top: -20px;
+}
+.step-3 .planets .orbit-6 {
+  width: 120vw;
+  height: 120vw;
+}
+@media (min-width: 768px) {
+  .step-3 .planets {
+    height: 100%;
+  }
+}
+@media (min-width: 1024px) {
+  .step-3 {
+    height: 200vh;
+  }
+  .step-3 .asteroids-bg {
+    background-size: 50%;
+    top: 0%;
+  }
+  .step-3 .planets .astrounauta {
+    width: 24.5vw;
+    height: 35vh;
+  }
+  .step-3 .planets span {
+    border: 0.2vw solid black;
+    padding: 1vh 2vw;
+    font-size: 2.5vw;
+  }
+  .step-3 .planets .orbit-center {
+    width: 12vw;
+    height: 12vw;
+    border: 0.5vw solid black;
+  }
+  .step-3 .planets .planet-box-1 {
+    width: 18vw;
+    height: 18vw;
+  }
+  .step-3 .planets .orbit-1 {
+    width: 18vw;
+    height: 18vw;
+  }
+  .step-3 .planets .planet-box-2 {
+    width: 23vw;
+    height: 23vw;
+  }
+  .step-3 .planets .orbit-2 {
+    width: 23vw;
+    height: 23vw;
+  }
+  .step-3 .planets .planet-box-3 {
+    width: 28vw;
+    height: 28vw;
+  }
+  .step-3 .planets .orbit-3 {
+    width: 28vw;
+    height: 28vw;
+  }
+  .step-3 .planets .planet-box-4 {
+    width: 33vw;
+    height: 33vw;
+    animation-duration: 15s;
+  }
+  .step-3 .planets .orbit-4 {
+    width: 33vw;
+    height: 33vw;
+  }
+  .step-3 .planets .planet-box-5 {
+    width: 38vw;
+    height: 38vw;
+    animation-duration: 12s;
+  }
+  .step-3 .planets .orbit-5 {
+    width: 38vw;
+    height: 38vw;
+  }
+  .step-3 .planets .planet-box-6 {
+    width: 43vw;
+    height: 43vw;
+    animation-duration: 17s;
+  }
+  .step-3 .planets .orbit-6 {
+    width: 43vw;
+    height: 43vw;
+  }
+}
+
+.step-4 {
+  width: 100%;
+  height: 120vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+}
+.step-4 .asteroids-bg {
+  top: 0;
+  position: absolute;
+  z-index: 0;
+  width: 100%;
+  height: 300%;
+  background-image: url("../assets/asteroids-bg.png");
+  background-size: 120%;
+  background-position: center;
+}
+.step-4 .necessidades {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: "IBM Plex Mono";
+  text-transform: uppercase;
+  margin-top: 10vh;
+  margin-bottom: 2vh;
+  position: relative;
+  z-index: 2;
+}
+.step-4 .necessidades p {
+  padding: 0.1em 0.5em;
+  border: 0.1em solid black;
+  margin-bottom: 0.5vh;
+  font-size: 6vw;
+  font-weight: 700;
+  background-color: white;
+}
+.step-4 .entendemos {
+  align-self: center;
+  font-family: "IBM Plex Mono";
+  text-transform: uppercase;
+  font-size: 5vw;
+  margin-bottom: 25vh;
+  position: relative;
+  z-index: 2;
+}
+.step-4 .abordagem {
+  font-family: "IBM Plex Mono";
+  text-transform: uppercase;
+  font-size: 4vw;
+  color: white;
+  background-color: black;
+  display: block;
+  width: max-content;
+  font-weight: 400;
+  padding: 0.2vh 2vw;
+  margin-left: 4vw;
+  margin-bottom: 2vh;
+}
+.step-4 .abordagem-2 {
+  display: none;
+}
+.step-4 .digital-first {
+  font-family: "Anton";
+  text-transform: uppercase;
+  font-size: 32.6vw;
+  line-height: 19vh;
+  transform: translateX(-2vw);
+  display: inline-block;
+  position: relative;
+  z-index: 2;
+}
+.step-4 svg {
+  position: absolute;
+  top: 13vh;
+  right: -1vw;
+  z-index: 1;
+  width: 60vw;
+  height: 60vh;
+  z-index: 1;
+}
+.step-4 .astronauta-backpack {
+  position: absolute;
+  z-index: 2;
+  right: -1vw;
+  top: 3vh;
+  width: 20vw;
+  height: 25vh;
+  background-image: url("../assets/astrounauta-backpack.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  animation-name: levit;
+  animation-duration: 5s;
+  animation-direction: alternate-reverse;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  transform-origin: center;
+}
+@keyframes levit {
+  from {
+    transform: rotate(-6deg) translateY(10px);
+  }
+  to {
+    transform: rotate(6deg) translateY(-10px);
+  }
+}
+@media (max-width: 375px) {
+  .step-4 svg {
+    top: 14vh;
+  }
+  .step-4 .astronauta-backpack {
+    top: 8.5vh;
+  }
+}
+@media (min-width: 768px) {
+  .step-4 {
+    height: 140vh;
+  }
+  .step-4 .digital-first {
+    line-height: 22.5vh;
+  }
+  .step-4 .abordagem {
+    margin-top: 10vh;
+  }
+  .step-4 svg {
+    top: 26vh;
+    right: 2vw;
+  }
+  .step-4 .astronauta-backpack {
+    top: 9vh;
+    right: 1vw;
+  }
+}
+@media (min-width: 1024px) {
+  .step-4 {
+    height: 140vh;
+  }
+  .step-4 .asteroids-bg {
+    background-size: 50%;
+  }
+  .step-4 .necessidades p {
+    font-size: 2.5vw;
+  }
+  .step-4 .entendemos {
+    font-size: 2.5vw;
+  }
+  .step-4 .abordagem {
+    opacity: 0;
+    font-size: 2vw;
+    margin: 0;
+    align-self: center;
+    background-color: transparent;
+    color: black;
+    margin-bottom: 10vh;
+  }
+  .step-4 .abordagem-2 {
+    font-family: "IBM Plex Mono";
+    text-transform: uppercase;
+    font-size: 2vw;
+    color: white;
+    background-color: black;
+    display: block;
+    width: max-content;
+    font-weight: 400;
+    padding: 0.2vh 2vw;
+    margin-top: 10vh;
+    align-self: center;
+  }
+  .step-4 .digital-first {
+    font-size: 13vw;
+    align-self: center;
+  }
+  .step-4 svg {
+    top: 26vh;
+    right: -4vw;
+  }
+  .step-4 .astronauta-backpack {
+    top: 7vh;
+    right: 7vw;
+    width: 25vw;
+    height: 30vh;
+  }
+}
+
+.step-5 {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.step-5 .asteroids-bg {
+  top: 0;
+  position: absolute;
+  z-index: 0;
+  width: 100%;
+  height: 200%;
+  background-image: url("../assets/asteroids-bg.png");
+  background-size: 120%;
+  background-position: center;
+}
+.step-5 .button {
+  width: 90vw;
+  height: 90vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1vw solid black;
+  position: absolute;
+  background-color: white;
+  transition: transform 2s ease;
+  z-index: 2;
+  cursor: url("../assets/mao2.png"), pointer;
+}
+.step-5 .button .big-arrow-up {
+  width: 23vw;
+  height: 23vw;
+  background-image: url("../assets/modern-arrow-top.png");
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  margin-bottom: 1px;
+}
+.step-5 .button .big-arrow-down {
+  width: 23vw;
+  height: 23vw;
+  background-image: url("../assets/mordern-arrow-down.png");
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.step-5 .button p {
+  font-family: "IBM Plex Mono";
+  text-transform: uppercase;
+  font-size: 4vw;
+  font-weight: 700;
+  margin: 3vh 0;
+}
+.step-5 .button .intern-circle-solid {
+  position: absolute;
+  width: 83vw;
+  height: 83vw;
+  border-radius: 50%;
+  border: 0.5vw solid black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  animation-name: rotate;
+  animation-timing-function: linear;
+  animation-duration: 7s;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+}
+.step-5 .button .intern-circle-solid .ball {
+  position: absolute;
+  width: 3vw;
+  height: 3vw;
+  border-radius: 50%;
+  border: 0.5vw solid black;
+  top: -1.8vw;
+}
+@keyframes rotate {
+  from {
+    transform: rotate(0);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.step-5 .button .intern-circle-dotted {
+  position: absolute;
+  width: 78vw;
+  height: 78vw;
+  border-radius: 50%;
+  border: 0.5vw dotted black;
+}
+.step-5 .extern-circle-dotted {
+  position: absolute;
+  width: 92vw;
+  height: 92vw;
+  border-radius: 50%;
+  border: 0.2vw dotted black;
+  animation-name: expand;
+  animation-timing-function: ease;
+  animation-duration: 1.5s;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+  z-index: 1;
+}
+.step-5 .extern-circle-dotted-2 {
+  animation-delay: 0.3s;
+  z-index: 1;
+}
+.step-5 .extern-circle-dotted-3 {
+  animation-delay: 0.6s;
+  z-index: 1;
+}
+@keyframes expand {
+  from {
+    transform: scale(1);
+    opacity: 1;
+  }
+  to {
+    transform: scale(1.2);
+    opacity: 0;
+  }
+}
+@media (min-width: 768px) {
+  .step-5 {
+    height: 85vh;
+  }
+}
+@media (min-width: 1024px) {
+  .step-5 {
+    height: 150vh;
+  }
+  .step-5 .asteroids-bg {
+    background-size: 50%;
+    height: 300%;
+  }
+  .step-5 .button {
+    width: 35vw;
+    height: 35vw;
+    border: 0.6vw solid black;
+  }
+  .step-5 .button .big-arrow-up {
+    width: 8vw;
+    height: 8vw;
+  }
+  .step-5 .button .big-arrow-down {
+    width: 8vw;
+    height: 8vw;
+  }
+  .step-5 .button p {
+    font-size: 1.5vw;
+  }
+  .step-5 .button .intern-circle-solid {
+    width: 32vw;
+    height: 32vw;
+    border: 3px solid black;
+  }
+  .step-5 .button .intern-circle-solid .ball {
+    width: 1vw;
+    height: 1vw;
+    border: 0.1vw solid black;
+    top: -0.6vw;
+  }
+  .step-5 .button .intern-circle-dotted {
+    width: 30.5vw;
+    height: 30.5vw;
+    border: 2px dotted black;
+  }
+  .step-5 .extern-circle-dotted {
+    width: 37vw;
+    height: 37vw;
+    border: 2px dotted black;
+  }
+}
+
+.step-6 {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+.step-6 .card {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+}
+.step-6 .card .card-title {
+  font-family: "IBM Plex Mono";
+  font-size: 9vw;
+  text-transform: uppercase;
+  width: 80%;
+}
+.step-6 .card .card-number {
+  margin-top: 5vh;
+  font-family: "IBM Plex Sans";
+  font-size: 25vw;
+  font-weight: 700;
+  -webkit-text-stroke: 1px black;
+  color: white;
+  display: inline-block;
+  width: 80%;
+}
+.step-6 .card .card-text {
+  margin-top: 4vh;
+  font-family: "IBM Plex Sans";
+  font-size: 4vw;
+  display: inline-block;
+  width: 80%;
+}
+.step-6 .controls {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  height: 10vh;
+  position: absolute;
+  bottom: 10vh;
+  cursor: url("../assets/mao2.png"), auto;
+}
+.step-6 .controls .box {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+.step-6 .controls .box .prev-arrow {
+  background-image: url("../assets/left-arrow.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  width: 10vw;
+  height: 1vh;
+  margin-left: 2vw;
+}
+.step-6 .controls .box .next-arrow {
+  background-image: url("../assets/right-arrow.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  width: 10vw;
+  height: 1vh;
+  margin-right: 2vw;
+}
+.step-6 .controls .label {
+  font-family: "IBM Plex Sans";
+  font-size: 3vw;
+  line-height: 3vw;
+  transform: translateY(-0.4vh);
+}
+@media (min-width: 1024px) {
+  .step-6 {
+    display: flex;
+    flex-direction: row;
+  }
+  .step-6 .card {
+    min-width: 50%;
+    width: 50%;
+    position: absolute;
+  }
+  .step-6 .card .card-title {
+    font-size: 3vw;
+  }
+  .step-6 .card .card-number {
+    font-size: 10vw;
+  }
+  .step-6 .card .card-text {
+    font-size: 1.5vw;
+  }
+  .step-6 .controls .box {
+    width: 8vw;
+  }
+  .step-6 .controls .label {
+    font-size: 1vw;
+    line-height: 1vw;
+  }
+}
+
+.step-7 {
+  width: 100%;
+  height: 50vh;
+  position: relative;
+  overflow: hidden;
+  transform: translateY(-2px);
+}
+.step-7 .svg-box {
+  width: 100%;
+  height: max-content;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.step-7 .svg-box svg {
+  width: 100vw;
+}
+.step-7 .svg-box .asteroids-bg {
+  width: 100%;
+  top: 100%;
+  height: 300%;
+  position: absolute;
+  background-image: url("../assets/asteroids-bg-white.png");
+  background-size: 100%;
+}
+.step-7 .astronauta-box {
+  width: 100%;
+  height: max-content;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: translateY(-1vh);
+}
+.step-7 .astronauta-box .astronauta {
+  width: 30vw;
+  height: 15vh;
+  background-image: url("../assets/astrounauta-without-head.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  transform: translateX(0.5vw);
+}
+@media (min-width: 768px) {
+  .step-7 {
+    transform: translateY(-2px);
+  }
+}
+@media (min-width: 1024px) {
+  .step-7 {
+    height: 73vh;
+    transform: translateY(-30px);
+  }
+  .step-7 .svg-box svg {
+    width: 50vw;
+  }
+  .step-7 .svg-box .asteroids-bg {
+    background-size: 50%;
+  }
+  .step-7 .astronauta-box .astronauta {
+    width: 30vw;
+    height: 25vh;
+  }
+}
+
+.step-8 {
+  width: 100%;
+  height: 150vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: hidden;
+  position: relative;
+}
+.step-8 .astronauta-baloon {
+  position: relative;
+  z-index: 1;
+  margin-top: 10vh;
+  width: 30%;
+  height: 30vh;
+  background-image: url("../assets/astronauta-baloon.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.step-8 .asteroids-bg {
+  top: -200px;
+  position: absolute;
+  z-index: 0;
+  width: 100%;
+  height: 200%;
+  background-image: url("../assets/asteroids-bg-white.png");
+  background-size: 100%;
+  background-color: black;
+}
+.step-8 .baloon-svg {
+  position: absolute;
+  width: 100vw;
+  height: 55vh;
+  top: -10vh;
+  left: -15vw;
+  z-index: 1;
+}
+.step-8 .animation-box {
+  margin-top: 25vh;
+  position: relative;
+  z-index: 1;
+  width: 80vw;
+  height: 60vh;
+  display: grid;
+  grid-template-columns: 1.5% 4.5% 5.4% 5% 2% 5.2% 2.2% 4.2% 14.2% 6.8% 14.8% 4.2% 2.2% 5.2% 6.2% 5% 5% 6.5%;
+  grid-template-rows: 8.8% 4.3% 3.1% 3.4% 3.3% 3.9% 3.4% 3.6% 2.5% 3.8% 4% 2.9% 3.6% 3.4% 3.4% 4.2% 2.5% 4.3% 4.4% 2.5% 8.5% 16.2%;
+  transform: translateY(-10vh);
+}
+.step-8 .animation-box .title {
+  grid-row: 22/23;
+  grid-column: 1/19;
+  display: block;
+  font-family: "IBM Plex Sans";
+  font-size: 5vw;
+  text-transform: uppercase;
+  color: white;
+  align-self: start;
+  justify-self: center;
+  border: 1vw solid white;
+  padding: 1vh 3vw;
+}
+.step-8 .animation-box .board {
+  width: 100%;
+  height: 100%;
+  background-color: white;
+  border-radius: 2px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.step-8 .animation-box .board p {
+  font-family: "IBM Plex Sans";
+  font-size: 5vw;
+  text-transform: uppercase;
+}
+.step-8 .animation-box .estrategia {
+  grid-row: 18/21;
+  grid-column: 6/15;
+}
+.step-8 .animation-box .conceito {
+  grid-row: 14/17;
+  grid-column: 7/14;
+}
+.step-8 .animation-box .metas {
+  grid-row: 10/13;
+  grid-column: 9/12;
+}
+.step-8 .animation-box .passos {
+  grid-row: 6/9;
+  grid-column: 8/13;
+}
+.step-8 .animation-box .orcamento {
+  grid-row: 2/5;
+  grid-column: 6/15;
+}
+.step-8 .animation-box .hose {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.step-8 .animation-box .hose .box {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+  animation-timing-function: linear;
+}
+.step-8 .animation-box .hose .box div {
+  background-color: white;
+}
+.step-8 .animation-box .hose-1 {
+  grid-row: 21/22;
+  grid-column: 10/11;
+  border-left: 3px solid white;
+  border-right: 3px solid white;
+}
+.step-8 .animation-box .hose-1 .box {
+  flex-direction: column;
+  animation-name: fluidY-1;
+  animation-duration: 6s;
+  height: max-content;
+}
+@keyframes fluidY-1 {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-50%);
+  }
+}
+.step-8 .animation-box .hose-1 .box div {
+  transform: rotate(40deg);
+  min-height: 1.5vw;
+  width: 10vw;
+  margin-bottom: 3vw;
+}
+.step-8 .animation-box .hose-2 {
+  grid-row: 19/20;
+  grid-column: 15/17;
+}
+.step-8 .animation-box .hose-2 .box {
+  flex-direction: row;
+  justify-content: center;
+  animation-name: fluidX-2;
+  animation-duration: 3s;
+}
+@keyframes fluidX-2 {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(4.5vw);
+  }
+}
+.step-8 .animation-box .hose-2 .box div {
+  height: 10vw;
+  min-width: 1.5vw;
+  margin-right: 3vw;
+  transform: rotate(-40deg);
+}
+.step-8 .animation-box .hose-2-border {
+  grid-row: 19/20;
+  grid-column: 15/16;
+  width: 100%;
+  height: 100%;
+  border-top: 3px solid white;
+  border-bottom: 3px solid white;
+}
+.step-8 .animation-box .hose-2-corner {
+  grid-row: 19/20;
+  grid-column: 16/17;
+  width: 100%;
+  height: 100%;
+  border-right: 3px solid white;
+  border-bottom: 3px solid white;
+}
+.step-8 .animation-box .hose-2-corner .corner {
+  width: 3px;
+  height: 3px;
+  background-color: white;
+}
+.step-8 .animation-box .hose-3 {
+  grid-row: 15/19;
+  grid-column: 16/17;
+}
+.step-8 .animation-box .hose-3 .box {
+  flex-direction: column;
+  animation-name: fluidY-3;
+  animation-duration: 6s;
+}
+@keyframes fluidY-3 {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-9vw);
+  }
+}
+.step-8 .animation-box .hose-3 .box div {
+  transform: rotate(40deg);
+  min-height: 1.5vw;
+  width: 10vw;
+  margin-bottom: 3vw;
+}
+.step-8 .animation-box .hose-3 .box div:nth-child(1) {
+  margin-top: 0.2vw;
+}
+.step-8 .animation-box .hose-3-border {
+  border-right: 3px solid white;
+  border-left: 3px solid white;
+  grid-row: 16/19;
+  grid-column: 16/17;
+}
+.step-8 .animation-box .hose-3-corner {
+  grid-row: 15/16;
+  grid-column: 16/17;
+  width: 100%;
+  height: 100%;
+  border-top: 3px solid white;
+  border-right: 3px solid white;
+  position: relative;
+}
+.step-8 .animation-box .hose-3-corner .corner {
+  width: 3px;
+  height: 3px;
+  background-color: white;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+}
+.step-8 .animation-box .hose-4 {
+  grid-row: 15/16;
+  grid-column: 14/17;
+}
+.step-8 .animation-box .hose-4 .box {
+  flex-direction: row;
+  justify-content: center;
+  animation-name: fluidX-4;
+  animation-duration: 3s;
+}
+@keyframes fluidX-4 {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-4.5vw);
+  }
+}
+.step-8 .animation-box .hose-4 .box div {
+  height: 10vw;
+  min-width: 1.5vw;
+  margin-right: 3vw;
+  transform: rotate(40deg);
+}
+.step-8 .animation-box .hose-4-border {
+  border-top: 3px solid white;
+  border-bottom: 3px solid white;
+  grid-row: 15/16;
+  grid-column: 14/16;
+}
+.step-8 .animation-box .hose-5 {
+  grid-row: 15/16;
+  grid-column: 4/7;
+}
+.step-8 .animation-box .hose-5 .box {
+  flex-direction: row;
+  justify-content: center;
+  animation-name: fluid-5;
+  animation-duration: 3s;
+}
+@keyframes fluid-5 {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-4.5vw);
+  }
+}
+.step-8 .animation-box .hose-5 .box div {
+  height: 10vw;
+  min-width: 1.5vw;
+  margin-right: 3vw;
+  transform: rotate(43deg);
+}
+.step-8 .animation-box .hose-5-border {
+  grid-row: 15/16;
+  grid-column: 5/7;
+  border-top: 3px solid white;
+  border-bottom: 3px solid white;
+}
+.step-8 .animation-box .hose-5-corner {
+  grid-row: 15/16;
+  grid-column: 4/5;
+  width: 100%;
+  height: 100%;
+  border-left: 3px solid white;
+  border-bottom: 3px solid white;
+  position: relative;
+}
+.step-8 .animation-box .hose-5-corner .corner {
+  width: 3px;
+  height: 3px;
+  background-color: white;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+.step-8 .animation-box .hose-6 {
+  grid-row: 11/15;
+  grid-column: 4/5;
+}
+.step-8 .animation-box .hose-6 .box {
+  flex-direction: column;
+  animation-name: fluidY-6;
+  animation-duration: 6s;
+}
+@keyframes fluidY-6 {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-9vw);
+  }
+}
+.step-8 .animation-box .hose-6 .box div {
+  transform: rotate(-42deg);
+  min-height: 1.5vw;
+  width: 10vw;
+  margin-bottom: 3vw;
+}
+.step-8 .animation-box .hose-6 .box div:nth-child(1) {
+  margin-top: 1.4vw;
+}
+.step-8 .animation-box .hose-6-border {
+  grid-row: 12/15;
+  grid-column: 4/5;
+  border-left: 3px solid white;
+  border-right: 3px solid white;
+}
+.step-8 .animation-box .hose-6-corner {
+  grid-row: 11/12;
+  grid-column: 4/5;
+  width: 100%;
+  height: 100%;
+  border-left: 3px solid white;
+  border-top: 3px solid white;
+  position: relative;
+}
+.step-8 .animation-box .hose-6-corner .corner {
+  width: 3px;
+  height: 3px;
+  background-color: white;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+.step-8 .animation-box .hose-7 {
+  grid-row: 11/12;
+  grid-column: 4/9;
+}
+.step-8 .animation-box .hose-7 .box {
+  flex-direction: row;
+  justify-content: center;
+  animation-name: fluidX-7;
+  animation-duration: 3s;
+}
+@keyframes fluidX-7 {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(4.2vw);
+  }
+}
+.step-8 .animation-box .hose-7 .box div {
+  height: 10vw;
+  min-width: 1.5vw;
+  margin-right: 3vw;
+  transform: rotate(-40deg);
+}
+.step-8 .animation-box .hose-7-border {
+  grid-row: 11/12;
+  grid-column: 5/9;
+  width: 100%;
+  height: 100%;
+  border-top: 3px solid white;
+  border-bottom: 3px solid white;
+}
+.step-8 .hose-8 {
+  grid-row: 11/12;
+  grid-column: 12/17;
+}
+.step-8 .hose-8 .box {
+  flex-direction: row;
+  justify-content: center;
+  animation-name: fluidX-7;
+  animation-duration: 3s;
+}
+@keyframes fluidX-7 {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(4.2vw);
+  }
+}
+.step-8 .hose-8 .box div {
+  height: 10vw;
+  min-width: 1.5vw;
+  margin-right: 3vw;
+  transform: rotate(-40deg);
+}
+.step-8 .hose-8-border {
+  grid-row: 11/12;
+  grid-column: 12/16;
+  width: 100%;
+  height: 100%;
+  border-top: 3px solid white;
+  border-bottom: 3px solid white;
+}
+.step-8 .hose-8-corner {
+  grid-row: 11/12;
+  grid-column: 16/17;
+  width: 100%;
+  height: 100%;
+  border-bottom: 3px solid white;
+  border-right: 3px solid white;
+  position: relative;
+}
+.step-8 .hose-8-corner .corner {
+  width: 3px;
+  height: 3px;
+  background-color: white;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.step-8 .hose-9 {
+  grid-row: 7/11;
+  grid-column: 16/17;
+}
+.step-8 .hose-9 .box {
+  flex-direction: column;
+  animation-name: fluidY-3;
+  animation-duration: 6s;
+}
+@keyframes fluidY-3 {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-9vw);
+  }
+}
+.step-8 .hose-9 .box div {
+  transform: rotate(40deg);
+  min-height: 1.5vw;
+  width: 10vw;
+  margin-bottom: 3vw;
+}
+.step-8 .hose-9 .box div:nth-child(1) {
+  margin-top: 0.2vw;
+}
+.step-8 .hose-9-border {
+  grid-row: 8/11;
+  grid-column: 16/17;
+  width: 100%;
+  height: 100%;
+  border-left: 3px solid white;
+  border-right: 3px solid white;
+}
+.step-8 .hose-9-corner {
+  grid-row: 7/8;
+  grid-column: 16/17;
+  width: 100%;
+  height: 100%;
+  border-top: 3px solid white;
+  border-right: 3px solid white;
+  position: relative;
+}
+.step-8 .hose-9-corner .corner {
+  width: 3px;
+  height: 3px;
+  background-color: white;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+.step-8 .hose-10 {
+  grid-row: 7/8;
+  grid-column: 13/17;
+}
+.step-8 .hose-10 .box {
+  flex-direction: row;
+  justify-content: center;
+  animation-name: fluidX-4;
+  animation-duration: 3s;
+}
+@keyframes fluidX-4 {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-4.5vw);
+  }
+}
+.step-8 .hose-10 .box div {
+  height: 10vw;
+  min-width: 1.5vw;
+  margin-right: 3vw;
+  transform: rotate(40deg);
+}
+.step-8 .hose-10-border {
+  grid-row: 7/8;
+  grid-column: 13/16;
+  width: 100%;
+  height: 100%;
+  border-top: 3px solid white;
+  border-bottom: 3px solid white;
+}
+.step-8 .hose-11 {
+  grid-row: 7/8;
+  grid-column: 2/8;
+}
+.step-8 .hose-11 .box {
+  flex-direction: row;
+  justify-content: center;
+  animation-name: fluidX-4;
+  animation-duration: 3s;
+}
+@keyframes fluidX-4 {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-4.5vw);
+  }
+}
+.step-8 .hose-11 .box div {
+  height: 10vw;
+  min-width: 1.5vw;
+  margin-right: 3vw;
+  transform: rotate(40deg);
+}
+.step-8 .hose-11-border {
+  grid-row: 7/8;
+  grid-column: 3/8;
+  width: 100%;
+  height: 100%;
+  border-top: 3px solid white;
+  border-bottom: 3px solid white;
+}
+.step-8 .hose-11-corner {
+  grid-row: 7/8;
+  grid-column: 2/3;
+  width: 100%;
+  height: 100%;
+  border-bottom: 3px solid white;
+  border-left: 3px solid white;
+  position: relative;
+}
+.step-8 .hose-11-corner .corner {
+  width: 3px;
+  height: 3px;
+  background-color: white;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+.step-8 .hose-12 {
+  grid-row: 3/7;
+  grid-column: 2/3;
+}
+.step-8 .hose-12 .box {
+  flex-direction: column;
+  animation-name: fluidY-6;
+  animation-duration: 6s;
+}
+@keyframes fluidY-6 {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-9vw);
+  }
+}
+.step-8 .hose-12 .box div {
+  transform: rotate(-42deg);
+  min-height: 1.5vw;
+  width: 10vw;
+  margin-bottom: 3vw;
+}
+.step-8 .hose-12 .box div:nth-child(1) {
+  margin-top: 3.8vw;
+}
+.step-8 .hose-12-border {
+  grid-row: 4/7;
+  grid-column: 2/3;
+  width: 100%;
+  height: 100%;
+  border-left: 3px solid white;
+  border-right: 3px solid white;
+}
+.step-8 .hose-12-corner {
+  grid-row: 3/4;
+  grid-column: 2/3;
+  width: 100%;
+  height: 100%;
+  border-left: 3px solid white;
+  border-top: 3px solid white;
+  position: relative;
+}
+.step-8 .hose-12-corner .corner {
+  width: 3px;
+  height: 3px;
+  background-color: white;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+}
+.step-8 .hose-13 {
+  grid-row: 3/4;
+  grid-column: 2/6;
+}
+.step-8 .hose-13 .box {
+  flex-direction: row;
+  justify-content: center;
+  animation-name: fluidX-7;
+  animation-duration: 3s;
+}
+@keyframes fluidX-7 {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(4.2vw);
+  }
+}
+.step-8 .hose-13 .box div {
+  height: 10vw;
+  min-width: 1.5vw;
+  margin-right: 3vw;
+  transform: rotate(-40deg);
+}
+.step-8 .hose-13-border {
+  grid-row: 3/4;
+  grid-column: 3/6;
+  width: 100%;
+  height: 100%;
+  border-top: 3px solid white;
+  border-bottom: 3px solid white;
+}
+.step-8 .hose-14 {
+  grid-row: 3/4;
+  grid-column: 15/18;
+}
+.step-8 .hose-14 .box {
+  flex-direction: row;
+  justify-content: center;
+  animation-name: fluidX-7;
+  animation-duration: 3s;
+}
+@keyframes fluidX-7 {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(4.2vw);
+  }
+}
+.step-8 .hose-14 .box div {
+  height: 10vw;
+  min-width: 1.5vw;
+  margin-right: 3vw;
+  transform: rotate(-40deg);
+}
+.step-8 .hose-14-border {
+  grid-row: 3/4;
+  grid-column: 15/17;
+  width: 100%;
+  height: 100%;
+  border-top: 3px solid white;
+  border-bottom: 3px solid white;
+}
+.step-8 .hose-14-corner {
+  grid-row: 3/4;
+  grid-column: 17/18;
+  width: 100%;
+  height: 100%;
+  border-bottom: 3px solid white;
+  border-right: 3px solid white;
+  position: relative;
+}
+.step-8 .hose-14-corner .corner {
+  width: 3px;
+  height: 3px;
+  background-color: white;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.step-8 .hose-15 {
+  grid-row: 1/3;
+  grid-column: 17/18;
+}
+.step-8 .hose-15 .box {
+  flex-direction: column;
+  animation-name: fluidY-3;
+  animation-duration: 6s;
+}
+@keyframes fluidY-3 {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-9vw);
+  }
+}
+.step-8 .hose-15 .box div {
+  transform: rotate(40deg);
+  min-height: 1.5vw;
+  width: 10vw;
+  margin-bottom: 3vw;
+}
+.step-8 .hose-15 .box div:nth-child(1) {
+  margin-top: 2.4vw;
+}
+.step-8 .hose-15-border {
+  grid-row: 1/3;
+  grid-column: 17/18;
+  width: 100%;
+  height: 100%;
+  border-left: 3px solid white;
+  border-right: 3px solid white;
+}
+.step-8 .nave-box {
+  position: relative;
+  grid-row: 1/2;
+  grid-column: 1/lastline;
+  width: 100%;
+  height: 100%;
+}
+.step-8 .nave-box .nave {
+  position: absolute;
+  top: -16vw;
+  right: -7.5vw;
+  width: 30vw;
+  height: 20vw;
+  background-image: url("../assets/nave.png");
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  animation-name: up;
+  animation-duration: 2s;
+  animation-delay: 0.7s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: ease-in;
+}
+@keyframes up {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-1.2vh);
+  }
+}
+@media (min-width: 768px) {
+  .step-8 {
+    transform: translateY(-1px);
+  }
+  .step-8 .animation-box {
+    width: 70vw;
+  }
+  .step-8 .astronauta-baloon {
+    margin-top: 10vh;
+    width: 25%;
+  }
+}
+@media (min-width: 1024px) {
+  .step-8 {
+    height: 160vh;
+    background-size: 50%;
+  }
+  .step-8 .asteroids-bg {
+    background-size: 50%;
+  }
+  .step-8 .baloon-svg {
+    position: absolute !important;
+    height: 85vh;
+  }
+  .step-8 .animation-box {
+    width: 40vw;
+    height: 70vh;
+  }
+  .step-8 .animation-box .title {
+    font-size: 2vw;
+    border: 0.4vw solid white;
+  }
+  .step-8 .animation-box .board p {
+    font-size: 1.8vw;
+  }
+  .step-8 .animation-box .nave-box .nave {
+    width: 12vw;
+    height: 15vw;
+    top: -10vw;
+    right: -3vw;
+  }
+}
+
+.step-9 {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+.step-9 .asteroids-bg {
+  top: -200px;
+  position: absolute;
+  z-index: 0;
+  width: 100%;
+  height: 300%;
+  background-image: url("../assets/asteroids-bg-white.png");
+  background-size: 100%;
+  background-color: black;
+}
+.step-9 .icon-box {
+  position: relative;
+  z-index: 1;
+  width: 70%;
+  height: max-content;
+  display: flex;
+  flex-direction: column;
+  margin-top: 10vh;
+  align-items: center;
+}
+.step-9 .icon-box h3 {
+  font-family: "IBM Plex Sans";
+  color: white;
+  font-weight: 400;
+  font-size: 3vw;
+  width: 100%;
+  margin-bottom: 1vh;
+}
+.step-9 .icon-box .icons {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+}
+.step-9 .icon-box .icons .icon {
+  width: 16%;
+  height: 5vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  transition: all 0.5s ease;
+  opacity: 0.5;
+}
+.step-9 .icon-box .icons .icon:nth-child(1) {
+  background-image: url("../assets/photograph.png");
+}
+.step-9 .icon-box .icons .icon:nth-child(2) {
+  background-image: url("../assets/adss.png");
+}
+.step-9 .icon-box .icons .icon:nth-child(3) {
+  background-image: url("../assets/dev.png");
+}
+.step-9 .icon-box .icons .icon:nth-child(4) {
+  background-image: url("../assets/seo.png");
+}
+.step-9 .icon-box .icons .icon:nth-child(5) {
+  background-image: url("../assets/redaction.png");
+}
+.step-9 p {
+  position: relative;
+  z-index: 1;
+  color: white;
+  font-family: "IBM Plex Sans";
+  font-size: 6vw;
+  font-weight: 500;
+  margin-top: 2vh;
+  text-transform: uppercase;
+}
+.step-9 .astronauta-baloon {
+  position: relative;
+  z-index: 1;
+  margin-top: 10vh;
+  width: 30%;
+  height: 30vh;
+  background-image: url("../assets/astronauta-baloon.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.step-9 .astronauta-whale {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 10vh;
+  width: 40%;
+  height: 25vh;
+  background-image: url("../assets/astronauta-whale.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.step-9 .whale-box {
+  margin-top: 10vh;
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 30vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.step-9 .whale-box svg {
+  position: absolute;
+  width: 150vw;
+}
+.step-9 .launch-day {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: max-content;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.step-9 .launch-day h1, .step-9 .launch-day h2 {
+  color: white;
+  text-transform: uppercase;
+}
+.step-9 .launch-day h1 {
+  font-family: "Anton";
+  font-size: 19vw;
+  white-space: nowrap;
+}
+.step-9 .launch-day h2 {
+  font-size: 5.7vw;
+  margin-top: -3vh;
+  font-family: "IBM Plex Sans";
+}
+@media (min-width: 768px) {
+  .step-9 {
+    transform: translateY(-1px);
+  }
+}
+@media (min-width: 1024px) {
+  .step-9 {
+    height: 150vh;
+  }
+  .step-9 .asteroids-bg {
+    background-size: 50%;
+  }
+  .step-9 .launch-day {
+    margin-bottom: 10vh;
+  }
+  .step-9 .launch-day h1 {
+    font-size: 11vw;
+    letter-spacing: 0.3vw;
+  }
+  .step-9 .launch-day h2 {
+    font-size: 3.5vw;
+  }
+  .step-9 .icon-box {
+    margin-top: 10vh;
+    width: 40%;
+  }
+  .step-9 .icon-box h3 {
+    font-size: 1.5vw;
+    margin-bottom: 2vh;
+  }
+  .step-9 .icon-box .icons .icon {
+    height: 9.5vh;
+  }
+  .step-9 p {
+    margin-top: 5vh;
+    font-size: 3.2vw;
+  }
+}
+
+.step-10 {
+  width: 100%;
+  height: 150vh;
+  background-image: url("../assets/asteroids-bg-white.png");
+  background-size: 100%;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+.step-10 .asteroids-bg {
+  top: -100%;
+  position: absolute;
+  z-index: 0;
+  width: 100%;
+  height: 300%;
+  background-image: url("../assets/asteroids-bg-white.png");
+  background-size: 100%;
+  background-color: black;
+}
+.step-10 .nave {
+  position: relative;
+  z-index: 1;
+  background-image: url("../assets/nave.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 20vw;
+  height: 10vh;
+  margin-top: 5vh;
+  margin-bottom: 1vh;
+  animation-name: up;
+  animation-duration: 2s;
+  animation-delay: 0.7s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: ease-in;
+}
+.step-10 .the-end {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 2vh;
+}
+.step-10 .arrow-down {
+  position: relative;
+  z-index: 1;
+  background-image: url("../assets/arrow-down.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 3vw;
+  height: 2vh;
+  margin-bottom: 20vh;
+}
+.step-10 p {
+  position: relative;
+  z-index: 1;
+  font-family: "IBM Plex Sans";
+  font-size: 4vw;
+  color: white;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.step-10 a {
+  position: relative;
+  z-index: 1;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-family: "IBM Plex Sans";
+  color: black;
+  background-color: white;
+  padding: 0.9vh 8vw;
+  border-radius: 50px;
+  font-size: 4vw;
+  margin-top: 7vh;
+  margin-bottom: 15vh;
+  cursor: url("../assets/mao2.png"), pointer;
+}
+.step-10 .astronauta-bike-box {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 88vw;
+  height: 88vw;
+}
+.step-10 .astronauta-bike-box .bike-box {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  animation-name: rotate;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+  animation-timing-function: linear;
+  animation-duration: 10s;
+}
+.step-10 .astronauta-bike-box .bike-box .biker {
+  width: 25vw;
+  height: 25vw;
+}
+.step-10 .astronauta-bike-box .bike-box .biker #right-wheel {
+  transform-origin: center;
+  transform-box: fill-box;
+  animation-name: rotate;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+  animation-duration: 4s;
+}
+.step-10 .astronauta-bike-box .bike-box .biker #left-wheel {
+  transform-origin: center;
+  transform-box: fill-box;
+  animation-name: rotate;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+  animation-duration: 4s;
+}
+.step-10 .astronauta-bike-box .planet {
+  position: absolute;
+  width: 40vw;
+  height: 40vw;
+}
+@media (min-width: 1024px) {
+  .step-10 {
+    height: 220vh;
+  }
+  .step-10 .asteroids-bg {
+    background-size: 50%;
+  }
+  .step-10 .nave {
+    margin-bottom: 4vh;
+  }
+  .step-10 .the-end {
+    margin-bottom: 4vh;
+  }
+  .step-10 p {
+    font-size: 2vw;
+  }
+  .step-10 .astronauta-bike-box {
+    width: 50vw;
+    height: 50vw;
+  }
+  .step-10 .astronauta-bike-box .bike-box .biker {
+    width: 13vw;
+    height: 13vw;
+  }
+  .step-10 .astronauta-bike-box .planet {
+    width: 25vw;
+    height: 25vw;
+  }
+  .step-10 a {
+    margin-bottom: 30vh;
+    padding: 0.3vh 3vw;
+    font-size: 1.5vw;
+  }
+}
+
+.rocket-box {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 3;
+  pointer-events: none;
+}
+.rocket-box .rocket-svg {
+  position: absolute;
+  bottom: 200px;
+  width: 75vw;
+  height: 520vh;
+  right: 0;
+}
+.rocket-box .rocket-svg-desk {
+  position: absolute;
+  bottom: 33vw;
+  width: 67.5vw;
+  height: 580vh;
+  right: 0;
+}
+.rocket-box .rocket {
+  width: 20vw;
+  height: 30vh;
+  background-image: url("../assets/1x/foguete1.png");
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  position: absolute;
+  transform: scale(0.5);
+}
+.rocket-box .rocket-2 {
+  width: 20vw;
+  height: 30vh;
+  background-image: url("../assets/1x/foguete5.png");
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  position: absolute;
+  transform: scale(0.5);
+}
+.rocket-box .trigger {
+  bottom: 0;
+  width: 100%;
+  position: absolute;
+  height: 520vh;
+}
+.rocket-box .rocket-svg-2 {
+  position: absolute;
+  top: 20vh;
+  width: 100vw;
+  height: 370vh;
+}
+.rocket-box .rocket-svg-2-desk {
+  position: absolute;
+  top: 10vh;
+  width: 100vw;
+  height: 450vh;
+}
+.rocket-box .trigger-2 {
+  top: 0;
+  width: 100%;
+  position: absolute;
+  height: 374vh;
+}
+@media (max-width: 375px) {
+  .rocket-box .rocket-svg {
+    position: absolute;
+    bottom: -180vh;
+    width: 82vw;
+    height: 900vh;
+    right: 0;
+  }
+}
+@media (min-width: 768px) {
+  .rocket-box .rocket-svg {
+    position: absolute;
+    bottom: 400px;
+    width: 70vw;
+    right: 0;
+  }
+  .rocket-box .rocket-svg-2 {
+    position: absolute;
+    height: 300vh;
+  }
+}
+@media (min-width: 1024px) {
+  .rocket-box .rocket-svg {
+    position: absolute;
+    bottom: 400px;
+    width: 80vw;
+    right: 0;
+  }
+  .rocket-box .trigger {
+    bottom: 33vw;
+    width: 100%;
+    position: absolute;
+    height: 550vh;
+  }
+  .rocket-box .trigger-2 {
+    top: 10vh;
+    width: 100%;
+    position: absolute;
+    height: 450vh;
+  }
+}
+
+::-webkit-scrollbar {
+  background-color: black;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: white;
+  border-radius: 50px;
+}
+
+/*# sourceMappingURL=all.css.map */

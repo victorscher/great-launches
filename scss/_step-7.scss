@@ -1,0 +1,75 @@
+.step-7{
+  width: 100%;
+  height: 50vh;
+  position: relative;
+  overflow: hidden;
+  transform: translateY(-2px);
+
+  .svg-box{
+    width: 100%;
+    height: max-content;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    svg{
+      width: 100vw;
+    }
+    
+    .asteroids-bg{
+      width: 100%;
+      top: 100%;
+      height: 300%;
+      position: absolute;
+      background-image: url("../assets/asteroids-bg-white.png");
+      background-size: 100%;
+    }
+  }
+
+  .astronauta-box{
+    width: 100%;
+    height: max-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transform: translateY(-1vh);
+
+    .astronauta{
+      width: 30vw;
+      height: 15vh;
+      background-image: url("../assets/astrounauta-without-head.png");
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center ;
+      transform: translateX(0.5vw);
+    }
+  }
+
+  @media (min-width: 768px) {
+    transform: translateY(-2px);
+  }
+
+  @media(min-width: 1024px){
+    height: 73vh;
+    transform: translateY(-30px);
+
+    .svg-box{
+      svg{
+        width: 50vw;
+      }
+
+      .asteroids-bg{
+        background-size: 50%;
+      }
+    }
+
+    .astronauta-box{
+
+      .astronauta{
+        width: 30vw;
+        height: 25vh;
+      }
+    }
+  }
+}

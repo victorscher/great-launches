@@ -1,0 +1,260 @@
+.step-1{
+  height: 100vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+
+
+  h1{
+    font-family: $ibm;
+    text-transform: uppercase;
+    font-size: 15.4vw;
+    line-height: 30vw;
+    position: absolute;
+    top: 70vh;
+    left: 12vw;
+    width: max-content;
+    transform: rotate(-90deg);
+    transform-origin: 0 0;
+    z-index: 2;
+
+
+    .lancamento{
+      font-family: $anton;
+      font-size: 40vw;
+      letter-spacing: 3vw;
+    }
+
+    span{
+      position: relative;
+      z-index: 2;
+    }
+
+    .astrounauta-bust{
+      position: absolute;
+      background-image: url("../assets/astrounauta-bust.png");
+      background-size: contain;
+      background-position: center;
+      background-repeat: no-repeat;
+      width: 36vw;
+      height: 25vh;
+      top: 18vw;
+      right: -100px;
+      transform: rotate(90deg);
+      z-index: 1;
+    }
+  }
+
+  .clouds{
+    width: 100%;
+    height: 40vh;
+    position: absolute;
+    top: 8vh;
+    z-index: 1;
+    overflow: hidden;
+
+    .animation-box{
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      top: 0;
+
+      @keyframes infinite-cloud {
+        from{
+          transform: translateX(0%);
+        }to{
+          transform: translateX(-100%);
+        }
+      }
+
+
+      .cloud-1{
+        position: absolute;
+        left: 67vw;
+        bottom: 0;
+        background-image: url("../assets/cloud-1.png");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        width: 30vw;
+        height: 10vh;
+      }
+
+      .cloud-2{
+        position: absolute;
+        left: 10vw;
+        bottom: 8vh;
+        background-image: url("../assets/cloud-3.png");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        width: 30vw;
+        height: 10vh;
+      }
+
+      .cloud-3{
+        position: absolute;
+        left: 65vw;
+        background-image: url("../assets/cloud-2.png");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        width: 30vw;
+        height: 10vh;
+      }
+
+      .cloud-4{
+        position: absolute;
+        left: 167vw;
+        bottom: 0;
+        background-image: url("../assets/cloud-1.png");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        width: 30vw;
+        height: 10vh;
+      }
+
+      .cloud-5{
+        position: absolute;
+        left: 110vw;
+        bottom: 8vh;
+        background-image: url("../assets/cloud-3.png");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        width: 30vw;
+        height: 10vh;
+      }
+
+      .cloud-6{
+        position: absolute;
+        left: 165vw;
+        background-image: url("../assets/cloud-2.png");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        width: 30vw;
+        height: 10vh;
+      }
+    }
+
+    .animation-box-1{
+      animation-name: infinite-cloud;
+      animation-duration: 20s;
+      animation-direction: normal;
+      animation-iteration-count: infinite;
+      animation-timing-function: linear;
+    }
+
+    .animation-box-2{
+      animation-name: infinite-cloud;
+      animation-duration: 15s;
+      animation-direction: normal;
+      animation-iteration-count: infinite;
+      animation-timing-function: linear;
+    }
+
+    .animation-box-3{
+      animation-name: infinite-cloud;
+      animation-duration: 30s;
+      animation-direction: normal;
+      animation-iteration-count: infinite;
+      animation-timing-function: linear;
+    }
+
+
+  }
+
+  .scroll-up{
+    width: 100%;
+    position: absolute;
+    bottom: 18vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+      span{
+        font-family: $ibm;
+        font-size: 3.5vw;
+        color: rgb(36, 36, 36);
+      }
+
+      .arrow-up{
+        background-image: url("../assets/arrow-up.png");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        width: 8vw;
+        height: 3vh;
+        margin-bottom: 2vh;
+        animation-name: up;
+        animation-duration: 0.7s;
+        animation-delay: 0.7s;
+        animation-iteration-count: infinite;
+        animation-direction: alternate;
+        animation-timing-function: ease-in;
+      }
+
+      @keyframes up {
+        from{
+          transform: translateY(0);
+        }to{
+          transform: translateY(-1.2vh);
+        }
+      }
+  }
+
+  .moon-floor{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 15vh;
+    background-image: url("../assets/moon-floor.svg");
+    background-size: cover;
+    background-position: center;
+  }
+
+  @media (min-width: 768px) {
+    
+  }
+
+  @media (min-width: 1024px){
+    height: 110vh;
+    
+    h1{
+      font-size: 5vw;
+      line-height: 8vw;
+      position: static;
+      transform: none;
+      margin-top: 30vh;
+
+      .lancamento{
+        font-size: 9.2vw;
+      }
+
+      .astrounauta-bust{
+        display: none;
+      }
+    }
+
+    .scroll-up{
+      bottom: 30vh;
+
+      span{
+        font-size: 2vw;
+      }
+    }
+
+    .moon-floor{
+      position: absolute;
+      bottom: 0;
+      width: 90%;
+      height: 30vh;
+      background-image: url("../assets/moon-floor.svg");
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+    }
+  }
+}

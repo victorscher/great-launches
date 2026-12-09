@@ -1,0 +1,187 @@
+.step-10{
+  width: 100%;
+  height: 150vh;
+  background-image: url("../assets/asteroids-bg-white.png");
+  background-size: 100%;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+
+  .asteroids-bg{
+    top: -100%;
+    position: absolute;
+    z-index: 0;
+    width: 100%;
+    height: 300%;
+    background-image: url("../assets/asteroids-bg-white.png");
+    background-size: 100%;
+    background-color: black;
+  }
+  
+
+  .nave{
+    position: relative;
+    z-index: 1;
+    background-image: url("../assets/nave.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 20vw;
+    height: 10vh;
+    margin-top: 5vh;
+    margin-bottom: 1vh;
+    animation-name: up;
+    animation-duration: 2s;
+    animation-delay: 0.7s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: ease-in;
+  }
+
+  .the-end{
+    position: relative;
+    z-index: 1;
+    margin-bottom: 2vh;
+  }
+
+  .arrow-down{
+    position: relative;
+    z-index: 1;
+    background-image: url("../assets/arrow-down.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 3vw;
+    height: 2vh;
+    margin-bottom:20vh;
+  }
+
+  p{
+    position: relative;
+    z-index: 1;
+    font-family: $ibmsans;
+    font-size: 4vw;
+    color: white;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+
+  a{
+    position: relative;
+    z-index: 1;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: $ibmsans;
+    color: black;
+    background-color: white;
+    padding: 0.9vh 8vw;
+    border-radius: 50px;
+    font-size: 4vw;
+    margin-top:  7vh;
+    margin-bottom: 15vh;
+    cursor: url("../assets/mao2.png"), pointer;
+  }
+
+  .astronauta-bike-box{
+    position: relative;
+    z-index: 1;
+    @include centralize;
+    position: relative;
+    width: 88vw;
+    height: 88vw;
+
+    .bike-box{
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      display: flex;
+      justify-content: center;
+      animation-name: rotate;
+      animation-iteration-count: infinite;
+      animation-direction: normal;
+      animation-timing-function: linear;
+      animation-duration: 10s;
+
+      .biker{
+        width: 25vw;
+        height: 25vw;
+
+        #right-wheel{
+          transform-origin: center;
+          transform-box: fill-box;
+          animation-name: rotate;
+          animation-timing-function: linear;
+          animation-iteration-count: infinite;
+          animation-direction: normal;
+          animation-duration: 4s;
+        }
+
+        #left-wheel{
+          transform-origin: center;
+          transform-box: fill-box;
+          animation-name: rotate;
+          animation-timing-function: linear;
+          animation-iteration-count: infinite;
+          animation-direction: normal;
+          animation-duration: 4s;
+        }
+      }
+    }
+
+    .planet{
+      position: absolute;
+      width: 40vw;
+      height: 40vw;
+    }
+  }
+
+  @media(min-width: 1024px){
+    height: 220vh;
+
+    .asteroids-bg{
+      background-size: 50%;
+    }
+
+    .nave{
+      margin-bottom: 4vh;
+    }
+
+    .the-end{
+      margin-bottom: 4vh;
+    }
+    
+    p{
+      font-size: 2vw;
+    }
+
+
+    .astronauta-bike-box{
+      width: 50vw;
+      height: 50vw;
+
+      .bike-box{
+        .biker{
+          width: 13vw;
+          height: 13vw;
+        }
+      }
+
+      .planet{
+        width: 25vw;
+        height: 25vw;
+      }
+    }
+
+    a{
+      margin-bottom: 30vh;
+      padding: 0.3vh 3vw;
+      font-size: 1.5vw;
+    }
+
+  }
+
+}

@@ -1,0 +1,43 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body{
+  display: flex;
+  flex-direction: column-reverse;
+  position: relative;
+  width: 100%;
+  cursor: url("../assets/mao1.png"),  auto;
+}
+
+
+
+$ibm: 'IBM Plex Mono';
+$ibmsans: 'IBM Plex Sans';
+$anton: 'Anton';
+
+@import 'mixins';
+@import 'step-1';
+@import 'step-2';
+@import 'step-3';
+@import 'step-4';
+@import 'step-5';
+@import 'step-6';
+@import 'step-7';
+@import 'step-8';
+@import 'step-9';
+@import 'step-10';
+@import 'rocket';
+
+
+::-webkit-scrollbar{
+  background-color: black;
+}
+
+::-webkit-scrollbar-thumb{
+  background-color: white;
+  border-radius: 50px;
+}
